@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>릴스에 나온 숙소 최저가</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#1c1b19;--sub:#77736b;--line:#e7e3da;--best:#0b7a52}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:480px;margin:0 auto;padding:0 16px 28px}
+header{padding:22px 4px 6px}
+h1{font-size:25px;font-weight:800;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.sub{margin:6px 0 0;color:var(--sub);font-size:14px}
+.find{display:block;width:100%;margin-top:14px;font:inherit;font-size:16px;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+.find:focus{outline:2px solid var(--ink);outline-offset:1px}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:14px;text-decoration:none;color:inherit}
+.ph{position:relative}
+.ph img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.no{position:absolute;left:10px;top:10px;background:#1c1b19;color:#fff;font-weight:800;font-size:17px;letter-spacing:.04em;border-radius:9px;padding:5px 10px;font-variant-numeric:tabular-nums}
+.t{padding:13px 14px 14px}
+h2{font-size:19px;margin:0;letter-spacing:-.01em}
+.name{margin:3px 0 0;color:var(--sub);font-size:12.5px}
+.one{margin:8px 0 0;font-size:14px}
+.price{margin:10px 0 0;font-size:13px;color:var(--sub)}
+.price b{font-size:18px;color:var(--best);font-variant-numeric:tabular-nums;margin-right:4px}
+.more{display:block;margin-top:12px;text-align:center;background:#1c1b19;color:#fff;font-weight:700;font-size:14.5px;border-radius:11px;padding:12px}
+.empty{display:none;margin:22px 4px 0;color:var(--sub);font-size:14px;text-align:center}
+footer{margin:18px 4px 0;color:var(--sub);font-size:12px;line-height:1.6}
+footer b{color:var(--ink);font-weight:600}
+</style>
+<script>window.HDC_PAGE={"kind": "index", "hotel": ""};window.track=function(n,p){try{if(window.gtag)gtag('event',n,Object.assign({page_kind:HDC_PAGE.kind,hotel:HDC_PAGE.hotel},p||{}))}catch(e){}};</script>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>릴스에 나온 숙소 최저가</h1>
+    <p class="sub">릴스에 나온 번호를 찾아 눌러 주세요</p>
+    <input class="find" id="find" type="search" inputmode="search" autocomplete="off" placeholder="번호나 이름으로 찾기 (예: 001)" aria-label="번호나 이름으로 찾기">
+  </header>
+<a class="card" data-k="002 2 삿포로 같은 한국 리조트 라테라스 리조트 전남 여수 돌산" href="laterrace.html" onclick="track('hotel_click',{target:'laterrace'})"><div class="ph"><img src="img/laterrace_1.jpg" alt="" loading="lazy"><span class="no">002</span></div><div class="t"><h2>삿포로 같은 한국 리조트</h2><p class="name">라테라스 리조트 · 전남 여수 돌산</p><p class="one">바다 앞 수영장과 겨울 불빛 마을이 있는 여수 리조트</p><p class="price"><b>8.2만원~</b> <span>1박 최저</span></p><span class="more">날짜별 최저가 보기 ›</span></div></a>
+<a class="card" data-k="001 1 고래 리조트 인스파이어 엔터테인먼트 리조트 인천 영종도 · 5성급" href="inspire.html" onclick="track('hotel_click',{target:'inspire'})"><div class="ph"><img src="img/inspire_1.jpg" alt="" loading="lazy"><span class="no">001</span></div><div class="t"><h2>고래 리조트</h2><p class="name">인스파이어 엔터테인먼트 리조트 · 인천 영종도 · 5성급</p><p class="one">천장에서 고래가 헤엄치는 한국 리조트</p><p class="price"><b>31.3만원~</b> <span>1박 최저</span></p><span class="more">날짜별 최저가 보기 ›</span></div></a>
+  <p class="empty" id="empty">그 번호의 숙소가 아직 없어요. 번호를 다시 확인해 주세요.</p>
+  <footer>
+    <b>이 페이지는 제휴마케팅이 포함된 광고로 커미션을 지급 받습니다.</b><br>
+    <b>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</b><br>
+    가격 기준 시각: 2026-12-05 03:25 · 가격은 수시로 바뀌니 결제 전 판매처 화면에서 꼭 확인하세요.
+  </footer>
+</div>
+<script>
+const find = document.getElementById("find"), cards = [...document.querySelectorAll(".card")];
+function filter() {
+  const q = find.value.trim().toLowerCase().replace(/번$/, "");
+  let n = 0;
+  for (const c of cards) {
+    const ok = !q || c.dataset.k.split(" ").some(w => w.startsWith(q)) || c.dataset.k.includes(q);
+    c.style.display = ok ? "" : "none"; if (ok) n++;
+  }
+  document.getElementById("empty").style.display = n ? "none" : "block";
+}
+find.addEventListener("input", filter);
+// 주소 뒤에 #001 처럼 번호가 붙어 오면 그 숙소만 먼저 보여 줍니다.
+if (location.hash.length > 1) { find.value = decodeURIComponent(location.hash.slice(1)); filter(); }
+</script>
+</body>
+</html>

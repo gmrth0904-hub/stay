@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>삿포로 같은 한국 리조트 최저가 달력</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#1c1b19;--sub:#77736b;--line:#e7e3da;--best:#0b7a52;--bestbg:#e3f4ec;--btn:#1c1b19;--btnink:#fff;--sun:#c8483a;--sat:#2f62c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:480px;margin:0 auto;padding-bottom:28px}
+.photos{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 16px;margin-top:16px}
+.photos img{width:86%;flex:none;aspect-ratio:5/4;object-fit:cover;border-radius:14px;scroll-snap-align:center}
+.photos img:only-child{width:100%}
+header{padding:16px 16px 4px}
+.back{display:inline-block;margin:14px 16px 0;color:var(--sub);font-size:13.5px;text-decoration:none}
+.back + .photos{margin-top:10px}
+.nick .no{display:inline-block;background:#1c1b19;color:#fff;font-size:15px;letter-spacing:.04em;border-radius:8px;padding:3px 8px;margin-right:8px;vertical-align:4px;font-variant-numeric:tabular-nums}
+.nick{font-size:26px;font-weight:800;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.name{margin:4px 0 0;color:var(--sub);font-size:14px}
+.one{margin:10px 0 0;font-size:15px}
+section{background:var(--card);margin:14px 16px 0;border-radius:16px;padding:14px 12px;border:1px solid var(--line)}
+h2{font-size:16px;margin:0 4px 2px}
+.cond{margin:0 4px 10px;color:var(--sub);font-size:12.5px}
+.dow,.week{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}
+.dow span{text-align:center;font-size:11.5px;color:var(--sub);padding:4px 0}
+.dow span:first-child{color:var(--sun)}.dow span:last-child{color:var(--sat)}
+.month{font-size:13px;font-weight:700;margin:12px 4px 4px}
+.week{margin-bottom:3px}
+.day{appearance:none;border:1px solid transparent;background:#faf9f6;border-radius:9px;min-height:58px;padding:5px 1px 4px;font:inherit;color:inherit;display:flex;flex-direction:column;align-items:center;gap:1px;cursor:pointer}
+.day .n{font-size:12.5px;font-weight:600}
+.day:nth-child(1) .n{color:var(--sun)}.day:nth-child(7) .n{color:var(--sat)}
+.day .p{font-size:11.5px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.day .s{font-size:9.5px;color:var(--sub);letter-spacing:-.04em}
+.day.none{cursor:default}.day.none .p{font-weight:400;color:#b5b0a6;font-size:10px}
+.day.out{visibility:hidden}
+.day.past{opacity:.35;cursor:default}
+.day.low{background:var(--bestbg)}.day.low .p{color:var(--best)}
+.day.on{border-color:var(--ink);background:#fff}
+.legend{margin:8px 4px 0;font-size:12px;color:var(--sub)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--bestbg);border:1px solid #bfe3d2;margin-right:4px;vertical-align:-1px}
+#detail h2{margin-bottom:10px}
+.row{display:flex;align-items:center;gap:10px;padding:11px 4px;border-top:1px solid var(--line)}
+.row .who{flex:1;min-width:0}
+.row .lab{font-size:15px;font-weight:700}
+.row .tag{display:inline-block;margin-left:6px;font-size:11px;font-weight:700;color:var(--best);background:var(--bestbg);border-radius:5px;padding:1px 6px;vertical-align:1px}
+.row .note{font-size:11.5px;color:var(--sub);margin-top:2px}
+.row .won{font-size:16px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.row .won.off{font-size:13px;font-weight:500;color:var(--sub)}
+.go{display:block;text-align:center;text-decoration:none;background:var(--btn);color:var(--btnink);font-weight:700;font-size:15px;border-radius:12px;padding:14px;margin:6px 4px 0}
+.go.sm{display:inline-block;margin:0;padding:8px 10px;font-size:12.5px;border-radius:9px;background:#efece5;color:var(--ink);white-space:nowrap}
+.hint{color:var(--sub);font-size:13.5px;margin:4px}
+footer{margin:18px 20px 0;color:var(--sub);font-size:12px;line-height:1.6}
+footer b{color:var(--ink);font-weight:600}
+</style>
+<script>window.HDC_PAGE={"kind": "hotel", "hotel": "laterrace"};window.track=function(n,p){try{if(window.gtag)gtag('event',n,Object.assign({page_kind:HDC_PAGE.kind,hotel:HDC_PAGE.hotel},p||{}))}catch(e){}};</script>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">‹ 다른 숙소 보기</a>
+  <div class="photos"><img src="img/laterrace_1.jpg" alt="" loading="lazy"><img src="img/laterrace_2.jpg" alt="" loading="lazy"></div>
+  <header>
+    <h1 class="nick"><span class="no">002</span>삿포로 같은 한국 리조트</h1>
+    <p class="name">라테라스 리조트 · 전남 여수 돌산</p>
+    <p class="one">바다 앞 수영장과 겨울 불빛 마을이 있는 여수 리조트</p>
+  </header>
+
+  <section>
+    <h2>날짜별 최저가</h2>
+    <p class="cond">1박 · 성인 2명 기준 · 날짜를 누르면 판매처별 가격이 나와요</p>
+    <div class="dow"><span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span></div>
+    <div id="cal"></div>
+    <p class="legend"><i></i>특히 싼 날 · 숫자는 만원 단위</p>
+  </section>
+
+  <section id="detail"><p class="hint">가격이 적힌 날짜를 눌러 보세요.</p></section>
+
+  <footer>
+    <b>이 페이지는 제휴마케팅이 포함된 광고로 커미션을 지급 받습니다.</b><br>
+    <b>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</b><br>
+    가격 기준 시각: 2026-12-05 03:25 · 가격과 남은 방은 수시로 바뀌니 결제 전 판매처 화면에서 꼭 확인하세요. 회원가·쿠폰 적용가가 섞여 있어 실제 결제 금액과 다를 수 있어요.
+  </footer>
+</div>
+<script>
+const D = {"today": "2026-12-05", "start": "2026-11-29", "end": "2027-01-16", "sellers": [{"key": "coupang", "label": "쿠팡 트래블", "short": "쿠팡", "url": "https://link.coupang.com/a/jdnUQUiGYe", "aff": true, "note": "검색에 나온 가장 싼 상품", "hop": "https://trip.coupang.com/tp/search?q=여수 라테라스&productType=ACCOMMODATION&checkIn={checkin}&checkOut={checkout}&numberOfAdults=2"}, {"key": "agoda", "label": "아고다", "short": "아고다", "url": "https://lpweb.kr/click.php?m=agoda&a=A100709957&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.agoda.com%2Fpartners%2Fpartnersearch.aspx%3Fpcs%3D1%26cid%3D1729890%26hid%3D11133658%26checkIn%3D{checkin}%26checkOut%3D{checkout}%26adults%3D2", "aff": true, "note": "세금·수수료 포함", "hop": ""}], "days": {"2026-12-09": {"coupang": 82463, "agoda": 84872}, "2026-12-16": {"coupang": 92500, "agoda": 84919}, "2026-12-19": {"coupang": 586215, "agoda": 607817}, "2026-12-24": {"coupang": 636738, "agoda": 665637}, "2026-12-31": {"coupang": 243127, "agoda": 320020}, "2027-01-09": {"coupang": 179066, "agoda": 175383}, "2027-01-13": {"coupang": 95800, "agoda": 91923}}};
+const pad = n => String(n).padStart(2, "0");
+const iso = d => d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+const parse = s => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
+const won = n => n.toLocaleString("ko-KR") + "원";
+const man = n => (Math.round(n / 1000) / 10).toFixed(1) + "만";
+const S = Object.fromEntries(D.sellers.map(s => [s.key, s]));
+const DOW = "일월화수목금토";
+
+function best(day) {
+  const r = D.days[day]; if (!r) return null;
+  let b = null;
+  for (const k in r) if (r[k] > 0 && (!b || r[k] < b.price)) b = { key: k, price: r[k] };
+  return b;
+}
+const all = Object.keys(D.days).map(best).filter(Boolean).map(b => b.price).sort((a, b) => a - b);
+const lowLine = all.length ? all[Math.max(0, Math.ceil(all.length * 0.3) - 1)] : 0;
+
+const cal = document.getElementById("cal");
+let cur = parse(D.start), endD = parse(D.end), month = -1, week = null, firstLow = null;
+while (cur <= endD) {
+  if (cur.getDay() === 0) {
+    const sat = new Date(cur); sat.setDate(sat.getDate() + 6);
+    const mm = (cur < parse(D.today) ? parse(D.today) : cur).getMonth();
+    if (mm !== month) {
+      month = mm;
+      const h = document.createElement("div"); h.className = "month";
+      h.textContent = (cur < parse(D.today) ? parse(D.today) : cur).getFullYear() + "년 " + (mm + 1) + "월";
+      cal.appendChild(h);
+    }
+    week = document.createElement("div"); week.className = "week"; cal.appendChild(week);
+  }
+  const d = iso(cur), b = best(d), el = document.createElement("button");
+  el.type = "button"; el.className = "day"; el.dataset.d = d;
+  let p = "확인 중", s = "";
+  if (d < D.today) { el.classList.add("past", "none"); p = ""; }
+  else if (b) { p = man(b.price); s = S[b.key].short; if (b.price <= lowLine) { el.classList.add("low"); firstLow = firstLow || d; } }
+  else if (D.days[d]) { p = "매진"; el.classList.add("none"); }
+  else el.classList.add("none");
+  const label = cur.getDate() === 1 ? (cur.getMonth() + 1) + "/1" : cur.getDate();
+  el.innerHTML = '<span class="n">' + label + '</span><span class="p">' + p + '</span><span class="s">' + s + '</span>';
+  if (!el.classList.contains("none")) el.addEventListener("click", () => show(d));
+  else el.disabled = true;
+  week.appendChild(el);
+  cur.setDate(cur.getDate() + 1);
+}
+
+function link(s, d) {
+  const next = parse(d); next.setDate(next.getDate() + 1);
+  return s.url.replaceAll("{checkin}", d).replaceAll("{checkout}", iso(next));
+}
+function show(d) {
+  document.querySelectorAll(".day.on").forEach(e => e.classList.remove("on"));
+  const cell = document.querySelector('.day[data-d="' + d + '"]'); if (cell) cell.classList.add("on");
+  const dt = parse(d), r = D.days[d], b = best(d);
+  if (show.user) track("date_click", { date: d });
+  const rows = D.sellers.map(s => ({ s, price: r[s.key] }))
+    .sort((a, c) => (a.price > 0 ? a.price : 9e12) - (c.price > 0 ? c.price : 9e12));
+  let h = "<h2>" + (dt.getMonth() + 1) + "월 " + dt.getDate() + "일 (" + DOW[dt.getDay()] + ") 1박</h2>";
+  for (const { s, price } of rows) {
+    const isBest = b && s.key === b.key;
+    h += '<div class="row"><div class="who"><div class="lab">' + s.label + (isBest ? '<span class="tag">최저가</span>' : "") +
+      '</div><div class="note">' + (price > 0 ? s.note : "") + "</div></div>" +
+      (price > 0 ? '<div class="won">' + won(price) + "</div>" +
+        (isBest ? "" : '<a class="go sm" rel="sponsored noopener" target="_blank" href="' + link(s, d) + '">보러 가기</a>')
+        : '<div class="won off">' + (price === 0 ? "매진" : "확인 중") + "</div>") + "</div>";
+  }
+  if (b) h += '<a class="go" rel="sponsored noopener" target="_blank" href="' + link(S[b.key], d) + '">' +
+    S[b.key].label + "에서 예약하러 가기 · " + won(b.price) + "</a>";
+  // 날짜가 주소로 안 넘어가고 날짜 넘기기(hop)도 안 켠 판매처는 손님이 날짜를 다시 골라야 해서 알려 줍니다.
+  const nd = rows.filter(x => x.price > 0 && !x.s.url.includes("{checkin}") && !x.s.hop).map(x => x.s.short);
+  if (nd.length) h += '<p class="note" style="margin:10px 2px 0;text-align:center">' + nd.join("·") +
+    " 화면이 열리면 날짜를 <b>" + (dt.getMonth() + 1) + "월 " + dt.getDate() + "일</b>로 다시 골라 주세요.</p>";
+  document.getElementById("detail").innerHTML = h;
+  // 쿠팡처럼 제휴 링크가 날짜를 지우는 곳: 누르면 제휴 링크로 새 창을 열고(이때 쿠팡이 24시간 추적을 걸어요),
+  // 잠시 뒤 그 창을 누른 날짜 화면으로 넘깁니다. 새 창이 막히면 평소처럼 제휴 링크만 열립니다.
+  document.querySelectorAll("#detail a.go").forEach(a => {
+    const s = D.sellers.find(x => a.href === link(x, d)); if (!s) return;
+    a.addEventListener("click", () => track("go_click", { seller: s.key, date: d, price: (r[s.key] || 0), main: !a.classList.contains("sm") }));
+    if (!s.hop) return;
+    a.addEventListener("click", ev => {
+      const w = window.open(a.href, "_blank"); if (!w) return;
+      ev.preventDefault();
+      const next = parse(d); next.setDate(next.getDate() + 1);
+      const to = s.hop.replaceAll("{checkin}", d).replaceAll("{checkout}", iso(next));
+      setTimeout(() => { try { w.location.href = to; } catch (e) {} }, 3000);
+    });
+  });
+}
+if (firstLow) show(firstLow);
+show.user = true;
+</script>
+</body>
+</html>
