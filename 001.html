@@ -174,7 +174,7 @@ function show(d) {
       '</div><div class="note">' + (price > 0 ? s.note : "") + "</div>" + (price > 0 && s.perk ? '<div class="perk">' + s.perk + "</div>" : "") + stamp(d, s.key, price) + "</div>" +
       (price > 0 ? '<div class="won">' + won(price) + "</div>" +
         (isBest ? "" : '<a class="go sm" data-seller="' + s.key + '" rel="sponsored nofollow noopener" target="_blank" href="' + link(s, d) + '">보러 가기</a>')
-        : '<div class="won off">' + (price === 0 ? "매진" : failed(d, s.key) ? "일시 확인 불가" : "확인 중") + "</div>") + "</div>";
+        : '<div class="won off">' + (price === 0 ? "매진" : failed(d, s.key) ? "일시 확인 불가" : (s.url ? "<a href=\"" + s.url + "\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;padding:6px 12px;border-radius:8px;background:#03c75a;color:#fff;font-size:13px;font-weight:700;text-decoration:none\">보러 가기 →</a>" : "확인 중")) + "</div>") + "</div>";
   }
   if (b) h += '<a class="go" data-seller="' + b.key + '" rel="sponsored nofollow noopener" target="_blank" href="' + link(S[b.key], d) + '">' +
     S[b.key].label + (b.old ? "에서 지금 가격 확인하기" : "에서 예약하러 가기 · " + won(b.price)) + "</a>";
